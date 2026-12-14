@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FDF8F2;
+  --color-paper: #FFFFFF;
+  --color-linen: #FAF2E7;
+  --color-espresso: #2B2623;
+  --color-espresso-muted: #5E554F;
+  --color-blush: #F5C6CE;
+  --color-blush-hover: #EEB3BE;
+  --color-butter: #F9E79F;
+  --color-sage: #BFD4C3;
+
+  --font-serif: var(--font-fraunces), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+    background-color: #FDF8F2;
+    color: #2B2623;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    background-color: #FDF8F2;
+    color: #2B2623;
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #F5C6CE;
+    color: #2B2623;
+  }
+}
+
+/* Subtle editorial paper dot pattern */
+.bg-storybook-paper {
+  background-color: #FDF8F2;
+  background-image: radial-gradient(rgba(43, 38, 35, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Soft storybook card elevation */
+.shadow-paper {
+  box-shadow: 0 10px 30px -12px rgba(43, 38, 35, 0.09), 0 2px 6px -2px rgba(43, 38, 35, 0.04);
+}
+
+.shadow-polaroid {
+  box-shadow:
+    0 18px 36px -14px rgba(43, 38, 35, 0.16),
+    0 4px 12px -4px rgba(43, 38, 35, 0.06);
+}
+
+.shadow-sticker {
+  box-shadow: 0 3px 0 rgba(43, 38, 35, 0.12);
+}
+
+/* Tactile pastel airmail border for postcard footer */
+.postcard-airmail-border {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #F5C6CE 0px,
+    #F5C6CE 14px,
+    #FDF8F2 14px,
+    #FDF8F2 24px,
+    #BFD4C3 24px,
+    #BFD4C3 38px,
+    #FDF8F2 38px,
+    #FDF8F2 48px
+  );
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.whimsical-cursor-active,
+  html.whimsical-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
