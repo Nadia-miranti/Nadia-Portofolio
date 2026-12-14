@@ -78,12 +78,12 @@ Seluruh teks profil, riwayat pengalaman, daftar sertifikasi, daftar keahlian, da
 
 ## Hosting ke GitHub Pages
 
-Repositori ini sudah dilengkapi workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) untuk build statis Next.js (`output: "export"` saat `GITHUB_PAGES=true`).
+Repositori ini (`https://github.com/Nadia-miranti/Nadia-Portofolio`) sudah dilengkapi workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) untuk build statis Next.js (`output: "export"` saat `GITHUB_PAGES=true`).
 
-1. Push repositori ke GitHub (`https://github.com/Nadia-miranti/<nama-repo>`).
-2. Buka tab **Settings → Pages** pada repositori GitHub.
-3. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
-4. Setiap push ke branch `main` (atau `master`) akan otomatis membangun dan mempublikasikan website ke GitHub Pages.
+1. Buka tab **Settings → Pages** pada repositori [`Nadia-miranti/Nadia-Portofolio`](https://github.com/Nadia-miranti/Nadia-Portofolio).
+2. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
+3. Jika workflow sudah sempat berjalan sebelum Pages diaktifkan, buka tab **Actions** dan klik **Re-run all jobs** (atau lakukan push baru ke `main`).
+4. Setelah workflow selesai, website portofolio akan live di `https://nadia-miranti.github.io/Nadia-Portofolio/`.
 
 ## Lisensi & Hak Cipta
 
